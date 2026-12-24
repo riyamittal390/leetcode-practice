@@ -8,7 +8,7 @@ public:
                 sum = sum + i;
             }
         }
-        if (sum == num) {
+        if (sum == original) {
             return true;
         }
         else {
