@@ -6,13 +6,13 @@ public:
         }
 
         long long revNum = 0;
-        int duplicate = x;
+        int original = x;
         while (x != 0) {
             int lastDigit = x % 10;
             revNum = (revNum * 10) + lastDigit;
             x = x / 10;
         }
-        if (duplicate == revNum) {
+        if (revNum == original) {
             return true;
         }
         else {
